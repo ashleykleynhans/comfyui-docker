@@ -23,7 +23,7 @@ variable "BASE_IMAGE_REPOSITORY" {
 }
 
 variable "BASE_IMAGE_VERSION" {
-    default = "2.6.3"
+    default = "2.7.0"
 }
 
 variable "APP_MANAGER_VERSION" {

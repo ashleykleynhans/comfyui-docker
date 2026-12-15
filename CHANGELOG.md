@@ -9,6 +9,7 @@ base image, Torch, xformers, or tooling changes that shipped alongside it.
 
 ## [v0.49.0] - 2026-12-15
 - Bump ComfyUI to v0.49.0.
+- Bump base image to 2.7.0.
 
 ## [v0.48.0] - 2026-12-10
 - Bump ComfyUI to v0.48.0.
