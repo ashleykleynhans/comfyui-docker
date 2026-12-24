@@ -11,7 +11,7 @@ variable "APP" {
 }
 
 variable "RELEASE" {
-    default = "v0.49.0"
+    default = "v0.50.0"
 }
 
 variable "RELEASE_SUFFIX" {
@@ -23,7 +23,7 @@ variable "BASE_IMAGE_REPOSITORY" {
 }
 
 variable "BASE_IMAGE_VERSION" {
-    default = "2.7.0"
+    default = "2.7.2"
 }
 
 variable "APP_MANAGER_VERSION" {
@@ -31,7 +31,7 @@ variable "APP_MANAGER_VERSION" {
 }
 
 variable "CIVITAI_DOWNLOADER_VERSION" {
-    default = "3.0.0"
+    default = "3.1.0"
 }
 
 group "default" {
